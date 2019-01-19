@@ -6,4 +6,7 @@ Text in **bold** is stuff that has been partially implemented
 
 Text in normal text is stuff that have been implemented
 
-* Stuff
+* Base game
+  * **Satellites**
+    * _Space telescopes_
+  * **Vision**
