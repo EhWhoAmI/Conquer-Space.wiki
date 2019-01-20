@@ -10,3 +10,12 @@ Text in normal text is stuff that have been implemented
   * **Satellites**
     * _Space telescopes_
   * **Vision**
+  * _Space ships_
+    * _Science ships_
+    * _Unmanned probes_
+    * _Military ships_
+  * _Building in space_
+  * _Interstellar travel_
+    * _FTL_
+  * _Dockyards_
+  * _AI for civs_
